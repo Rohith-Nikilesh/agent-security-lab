@@ -1,0 +1,26 @@
+[project]
+name = "agent-security-lab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Rohith-Nikilesh" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]>=2.4.1",
+    "ollama>=0.6.5",
+]
+
+[project.scripts]
+agent-security-lab = "agent_security_lab:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.workspace]
+members = [
+    "demo-server",
+    "demo-server-2",
+]
